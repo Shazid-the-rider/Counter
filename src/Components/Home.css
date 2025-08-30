@@ -1,0 +1,11 @@
+.jbutton button{
+    background-color: black;
+    border: none;
+    width: 100px;
+    color: white;
+    
+}
+.jbutton{
+    display: flex;
+    column-gap: 20px;
+}
